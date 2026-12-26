@@ -1,10 +1,10 @@
 // JavaScript DOM 1
 
-let button_1 = document.querySelector('.button_1');
-let button_2 = document.querySelector('.button_2');
-let button_3 = document.querySelector('.button_3');
+const button_1 = document.querySelector('.button_1');
+const button_2 = document.querySelector('.button_2');
+const button_3 = document.querySelector('.button_3');
 
-let paragraphs = document.querySelectorAll('.text');
+const paragraphs = document.querySelectorAll('.text');
 
 function randomColors() {
     const r = Math.floor(Math.random() * 256);
@@ -38,15 +38,15 @@ button_3.addEventListener('click', () => {
 
 // JavaScript DOM 2
 
-let user_title = document.querySelector('#title');
-let user_paragraph = document.querySelector('#paragraph');
-let form_button = document.querySelector('form button');
-let article_section = document.querySelector('.article_section');
+const user_title = document.querySelector('#title');
+const user_paragraph = document.querySelector('#paragraph');
+const form_button = document.querySelector('form button');
+const article_section = document.querySelector('.article_section');
 
 form_button.addEventListener('click', () => {
 
-    let title_value = user_title.value.trim();
-    let paragraph_value = user_paragraph.value.trim();
+    const title_value = user_title.value.trim();
+    const paragraph_value = user_paragraph.value.trim();
 
     if (title_value === '' || paragraph_value === '') {
         alert('Title and paragraph are required.');
